@@ -108,7 +108,7 @@ export default function Navbar() {
           >
             <Link
               className={iconButton}
-              href="/coming-soon"
+              href="/account"
               aria-label="Your account"
             >
               <UserRound size={16} strokeWidth={1.4} />
@@ -161,7 +161,7 @@ export default function Navbar() {
                   <li key={product.id}>
                     <Link
                       className="flex justify-between gap-5 px-0.5 py-2 text-xs text-[#a7a29c] transition-colors hover:text-[#f5f1eb]"
-                      href={`/coming-soon?piece=${product.id}`}
+                      href={`/timepieces/${product.id}`}
                       onClick={() => setSearchOpen(false)}
                     >
                       <span>{product.name}</span>

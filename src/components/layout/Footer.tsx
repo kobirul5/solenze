@@ -23,16 +23,16 @@ const columns = [
     links: [
       { label: "Our Story", href: "#story" },
       { label: "Craftsmanship", href: "#craftsmanship" },
-      { label: "Careers", href: "/coming-soon" },
-      { label: "Press & Media", href: "/coming-soon" },
+      { label: "Careers", href: "/careers" },
+      { label: "Press & Media", href: "/press" },
     ],
   },
   {
     title: "Legal",
     links: [
-      { label: "Privacy Policy", href: "/coming-soon" },
-      { label: "Terms & Conditions", href: "/coming-soon" },
-      { label: "Cookie Policy", href: "/coming-soon" },
+      { label: "Privacy Policy", href: "/privacy-policy" },
+      { label: "Terms & Conditions", href: "/terms-and-conditions" },
+      { label: "Cookie Policy", href: "/cookie-policy" },
     ],
   },
 ];
@@ -92,7 +92,7 @@ export default function Footer() {
             >
               <Link
                 className="grid h-7 w-7 place-items-center transition-colors hover:text-[#b59a68]"
-                href="/coming-soon"
+                href="/social/facebook"
                 aria-label="Facebook"
               >
                 <svg
@@ -114,7 +114,7 @@ export default function Footer() {
             >
               <Link
                 className="grid h-7 w-7 place-items-center transition-colors hover:text-[#b59a68]"
-                href="/coming-soon"
+                href="/social/instagram"
                 aria-label="Instagram"
               >
                 <svg
@@ -148,7 +148,7 @@ export default function Footer() {
             >
               <Link
                 className="grid h-7 w-7 place-items-center transition-colors hover:text-[#b59a68]"
-                href="/coming-soon"
+                href="/social/youtube"
                 aria-label="YouTube"
               >
                 <svg
@@ -170,7 +170,7 @@ export default function Footer() {
             >
               <Link
                 className="grid h-7 w-7 place-items-center transition-colors hover:text-[#b59a68]"
-                href="/coming-soon"
+                href="/social/twitter"
                 aria-label="Twitter"
               >
                 <svg

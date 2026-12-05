@@ -44,7 +44,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
     >
       <div className="mx-auto flex h-[92px] w-[min(1240px,calc(100%-64px))] items-center justify-between max-[620px]:h-16 max-[620px]:w-[calc(100%-40px)]">
         <Link
-          href="/coming-soon"
+          href="/"
           className="inline-flex items-center transition-opacity hover:opacity-80"
           aria-label="Solenzé home"
         >
@@ -98,7 +98,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
                 </Link>
               ))}
               <Link
-                href="/coming-soon"
+                href="/login"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="mt-2 inline-flex items-center justify-center rounded-full bg-[#087ef5] px-5 py-2.5 text-xs font-semibold tracking-wide text-white transition-colors hover:bg-[#0567ca]"
               >

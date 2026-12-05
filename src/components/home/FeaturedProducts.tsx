@@ -23,7 +23,7 @@ export default function FeaturedProducts() {
         }
         description="Crafted with precision and admired worldwide, these signature pieces define timeless elegance."
         action={
-          <CTAButton className="group" href="/coming-soon">
+          <CTAButton className="group" href="/timepieces">
             Explore more
           </CTAButton>
         }

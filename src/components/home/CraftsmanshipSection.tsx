@@ -103,7 +103,7 @@ export default function CraftsmanshipSection() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 }}
             transition={{ duration: 0.65, delay: 0.46, ease: LUXURY_EASE }}
           >
-            <CTAButton href="/coming-soon">Learn more</CTAButton>
+            <CTAButton href="/craftsmanship">Learn more</CTAButton>
           </motion.div>
         </div>
       </div>

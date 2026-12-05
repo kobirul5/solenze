@@ -41,7 +41,7 @@ export default function CollectionCard({
     >
       <Link
         className="group relative block h-full w-full overflow-hidden bg-[#121110]"
-        href={`/coming-soon?collection=${collection.id}`}
+        href={`/collections/${collection.id}`}
         aria-label={`Explore ${collection.name}`}
       >
         <motion.div

@@ -29,7 +29,7 @@ export default function ProductCard({ product, index }: ProductCardProps) {
     >
       <Link
         className="group relative block aspect-[0.82] overflow-hidden bg-[#141313]"
-        href={`/coming-soon?piece=${product.id}`}
+        href={`/timepieces/${product.id}`}
         aria-label={`View ${product.name}, ${product.price}`}
       >
         <motion.div
