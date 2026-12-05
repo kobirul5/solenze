@@ -1,0 +1,34 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js output
+/.next/
+/out/
+/build/
+
+# Local environment variables
+.env*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+bun-debug.log*
+
+# Tests and tooling
+/coverage/
+/.turbo/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Deployment
+/.vercel/
+
+# Local OS files
+.DS_Store
+*.pem
