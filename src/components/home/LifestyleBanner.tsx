@@ -64,7 +64,7 @@ export default function LifestyleBanner() {
         transition={{ duration: 1.1, ease: CINEMATIC_EASE }}
       >
         <motion.div
-          className="relative h-full w-full will-change-transform"
+          className="absolute inset-0 will-change-transform"
           style={{
             y: parallaxY,
             scale: shouldReduceMotion || !isDesktop ? 1 : 1.12,

@@ -45,7 +45,7 @@ export default function CollectionCard({
         aria-label={`Explore ${collection.name}`}
       >
         <motion.div
-          className="relative h-full w-full"
+          className="absolute inset-0"
           initial={{ scale: 1.07, opacity: 0.7 }}
           whileInView={{ scale: 1, opacity: 1 }}
           viewport={DEFAULT_VIEWPORT}

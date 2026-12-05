@@ -33,7 +33,7 @@ export default function ProductCard({ product, index }: ProductCardProps) {
         aria-label={`View ${product.name}, ${product.price}`}
       >
         <motion.div
-          className="relative h-full w-full"
+          className="absolute inset-0"
           initial={{ scale: 1.07, opacity: 0.75 }}
           whileInView={{ scale: 1, opacity: 1 }}
           viewport={DEFAULT_VIEWPORT}

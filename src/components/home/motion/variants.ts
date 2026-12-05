@@ -5,7 +5,7 @@ export const CINEMATIC_EASE = [0.16, 1, 0.3, 1] as const;
 
 export const DEFAULT_VIEWPORT = {
   once: true,
-  amount: 0.18,
+  amount: 0.08,
 } as const;
 
 export const fadeUpItem: Variants = {

@@ -37,7 +37,7 @@ export default function CraftsmanshipSection() {
         transition={{ duration: 1.0, ease: CINEMATIC_EASE }}
       >
         <motion.div
-          className="relative h-full w-full"
+          className="absolute inset-0"
           initial={{ scale: shouldReduceMotion ? 1 : 1.08 }}
           whileInView={{ scale: 1 }}
           viewport={DEFAULT_VIEWPORT}
@@ -82,7 +82,7 @@ export default function CraftsmanshipSection() {
 
         <div className="flex flex-col gap-5 min-[761px]:flex-row min-[761px]:items-end min-[761px]:justify-between min-[761px]:gap-6">
           <motion.div
-            className="group relative aspect-[5/4] w-full max-w-[270px] overflow-hidden bg-[#161514] min-[521px]:max-w-[250px] min-[1101px]:max-w-[280px]"
+            className="group relative aspect-[5/4] w-full max-w-[270px] overflow-hidden bg-[#161514] min-[521px]:max-w-[250px] min-[761px]:w-[250px] min-[1101px]:w-[280px] min-[1101px]:max-w-[280px]"
             initial={
               shouldReduceMotion
                 ? { opacity: 0 }
@@ -97,7 +97,7 @@ export default function CraftsmanshipSection() {
             transition={{ duration: 0.9, delay: 0.34, ease: CINEMATIC_EASE }}
           >
             <motion.div
-              className="relative h-full w-full"
+              className="absolute inset-0"
               initial={{ scale: shouldReduceMotion ? 1 : 1.07 }}
               whileInView={{ scale: 1 }}
               viewport={DEFAULT_VIEWPORT}
