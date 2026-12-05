@@ -29,8 +29,8 @@ export default function FeaturedProducts() {
         }
       />
       <div className="grid grid-cols-2 gap-x-3 gap-y-6 min-[761px]:grid-cols-4 min-[761px]:gap-[14px]">
-        {products.map((product) => (
-          <ProductCard key={product.id} product={product} />
+        {products.map((product, index) => (
+          <ProductCard key={product.id} product={product} index={index} />
         ))}
       </div>
     </section>
