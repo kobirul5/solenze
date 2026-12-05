@@ -8,7 +8,7 @@ import CraftsmanshipSection from "./CraftsmanshipSection";
 
 export default function HomePage() {
   return (
-    <div className="watch-home">
+    <div className="min-h-screen overflow-hidden bg-[#050505] text-[#f5f1eb]">
       <Navbar />
       <main>
         <HeroSection />
