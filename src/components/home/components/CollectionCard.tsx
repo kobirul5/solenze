@@ -15,7 +15,10 @@ const slotClasses: Record<number, string> = {
   3: "aspect-[3/4] min-[521px]:aspect-auto min-[521px]:col-start-3 min-[521px]:row-start-1 min-[521px]:row-span-2 min-[521px]:h-full",
 };
 
-export default function CollectionCard({ collection, index }: CollectionCardProps) {
+export default function CollectionCard({
+  collection,
+  index,
+}: CollectionCardProps) {
   return (
     <Link
       className={`group relative block overflow-hidden bg-[#121110] ${slotClasses[index] ?? ""}`}

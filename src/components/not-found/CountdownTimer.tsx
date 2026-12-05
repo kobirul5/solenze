@@ -31,7 +31,13 @@ function getNextTime(previous: TimeLeft): TimeLeft {
     return { ...previous, hours: previous.hours - 1, minutes: 59, seconds: 59 };
   }
   if (previous.days > 0) {
-    return { ...previous, days: previous.days - 1, hours: 23, minutes: 59, seconds: 59 };
+    return {
+      ...previous,
+      days: previous.days - 1,
+      hours: 23,
+      minutes: 59,
+      seconds: 59,
+    };
   }
   return previous;
 }

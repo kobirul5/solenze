@@ -4,7 +4,8 @@ import { Play } from "lucide-react";
 import CTAButton from "./components/CTAButton";
 import RatingDisplay from "./components/RatingDisplay";
 
-const shell = "mx-auto w-[calc(100%-2.5rem)] max-w-[1440px] min-[521px]:w-[calc(100%-4rem)] min-[1101px]:w-[calc(100%-8rem)]";
+const shell =
+  "mx-auto w-[calc(100%-2.5rem)] max-w-[1440px] min-[521px]:w-[calc(100%-4rem)] min-[1101px]:w-[calc(100%-8rem)]";
 const serif = "font-[family-name:var(--font-cormorant)] font-normal";
 
 export default function HeroSection() {
@@ -24,13 +25,10 @@ export default function HeroSection() {
           <span className="block text-[#aaa59f]">Redefined.</span>
         </h1>
         <p className="my-5 max-w-[380px] text-[24px] leading-[1.4] text-[#c1bdb7] min-[640px]:my-[22px_20px] min-[640px]:max-w-[340px] min-[1101px]:max-w-[400px]">
-          Discover handcrafted luxury watches that blend tradition with innovation.
+          Discover handcrafted luxury watches that blend tradition with
+          innovation.
         </p>
-        <CTAButton
-          href="#timepieces"
-        >
-          Buy now
-        </CTAButton>
+        <CTAButton href="#timepieces">Buy now</CTAButton>
       </div>
 
       <div className="relative mx-auto h-[600px] w-full max-w-[480px] overflow-hidden min-[640px]:h-[580px] min-[640px]:max-w-none min-[1101px]:h-[700px]">
@@ -51,13 +49,22 @@ export default function HeroSection() {
           role="group"
           aria-label="Featured watch slides"
         >
-          <span className="grid h-[27px] w-[27px] place-items-center rounded-full bg-[#292726]" aria-label="Slide 1 of 3">
+          <span
+            className="grid h-[27px] w-[27px] place-items-center rounded-full bg-[#292726]"
+            aria-label="Slide 1 of 3"
+          >
             <span className="h-2 w-2 rounded-full bg-[#e05232]" />
           </span>
-          <span className="grid h-[27px] w-[27px] place-items-center rounded-full bg-[#292726]" aria-label="Slide 2 of 3">
+          <span
+            className="grid h-[27px] w-[27px] place-items-center rounded-full bg-[#292726]"
+            aria-label="Slide 2 of 3"
+          >
             <span className="h-2 w-2 rounded-full bg-[#77712e]" />
           </span>
-          <span className="grid h-[27px] w-[27px] place-items-center rounded-full bg-[#292726]" aria-label="Slide 3 of 3">
+          <span
+            className="grid h-[27px] w-[27px] place-items-center rounded-full bg-[#292726]"
+            aria-label="Slide 3 of 3"
+          >
             <span className="h-2 w-2 rounded-full bg-[#752d31]" />
           </span>
         </div>

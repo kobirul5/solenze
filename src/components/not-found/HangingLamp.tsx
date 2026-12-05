@@ -15,7 +15,18 @@ export default function HangingLamp() {
         className="relative origin-top flex flex-col items-center"
         initial={{ rotate: shouldReduceMotion ? -5 : 26 }}
         animate={{ rotate: shouldReduceMotion ? -5 : [26, -26, 26] }}
-        transition={shouldReduceMotion ? { duration: 0 } : { duration: 6.6, repeat: Infinity, ease: [[0.37, 0, 0.63, 1], [0.37, 0, 0.63, 1]] }}
+        transition={
+          shouldReduceMotion
+            ? { duration: 0 }
+            : {
+                duration: 6.6,
+                repeat: Infinity,
+                ease: [
+                  [0.37, 0, 0.63, 1],
+                  [0.37, 0, 0.63, 1],
+                ],
+              }
+        }
       >
         {/* Top ceiling wire */}
         <div className="h-20 w-[1.5px] bg-gradient-to-b from-neutral-800 via-neutral-500 to-neutral-400 sm:h-24" />
@@ -35,7 +46,14 @@ export default function HangingLamp() {
             >
               <defs>
                 {/* Outer shade realistic metallic finish */}
-                <linearGradient id="shade-metal" x1="20" y1="0" x2="140" y2="70" gradientUnits="userSpaceOnUse">
+                <linearGradient
+                  id="shade-metal"
+                  x1="20"
+                  y1="0"
+                  x2="140"
+                  y2="70"
+                  gradientUnits="userSpaceOnUse"
+                >
                   <stop offset="0%" stopColor="#484a4d" />
                   <stop offset="25%" stopColor="#2c2d30" />
                   <stop offset="50%" stopColor="#1e1f21" />
@@ -44,14 +62,28 @@ export default function HangingLamp() {
                 </linearGradient>
 
                 {/* Subtle highlight sheen across the cone */}
-                <linearGradient id="shade-sheen" x1="70" y1="0" x2="95" y2="75" gradientUnits="userSpaceOnUse">
+                <linearGradient
+                  id="shade-sheen"
+                  x1="70"
+                  y1="0"
+                  x2="95"
+                  y2="75"
+                  gradientUnits="userSpaceOnUse"
+                >
                   <stop offset="0%" stopColor="rgba(255,255,255,0.4)" />
                   <stop offset="50%" stopColor="rgba(255,255,255,0.08)" />
                   <stop offset="100%" stopColor="rgba(255,255,255,0)" />
                 </linearGradient>
 
                 {/* Inner illuminated reflector mouth */}
-                <linearGradient id="inner-mouth-glow" x1="80" y1="62" x2="80" y2="82" gradientUnits="userSpaceOnUse">
+                <linearGradient
+                  id="inner-mouth-glow"
+                  x1="80"
+                  y1="62"
+                  x2="80"
+                  y2="82"
+                  gradientUnits="userSpaceOnUse"
+                >
                   <stop offset="0%" stopColor="#fff8e8" />
                   <stop offset="50%" stopColor="#ffffff" />
                   <stop offset="100%" stopColor="#fdeed0" />
@@ -95,13 +127,7 @@ export default function HangingLamp() {
               />
 
               {/* Central incandescent bulb element */}
-              <ellipse
-                cx="80"
-                cy="71"
-                rx="14"
-                ry="5"
-                fill="#ffffff"
-              />
+              <ellipse cx="80" cy="71" rx="14" ry="5" fill="#ffffff" />
             </svg>
 
             {/* Glowing aperture bulb bloom */}
@@ -130,7 +156,14 @@ export default function HangingLamp() {
             style={{ mixBlendMode: "screen", overflow: "visible" }}
           >
             <defs>
-              <linearGradient id="lamp-beam-grad" x1="390" y1="0" x2="390" y2="540" gradientUnits="userSpaceOnUse">
+              <linearGradient
+                id="lamp-beam-grad"
+                x1="390"
+                y1="0"
+                x2="390"
+                y2="540"
+                gradientUnits="userSpaceOnUse"
+              >
                 <stop offset="0%" stopColor="#ffffff" stopOpacity="0.75" />
                 <stop offset="12%" stopColor="#fffaf0" stopOpacity="0.5" />
                 <stop offset="35%" stopColor="#f5f0e6" stopOpacity="0.25" />
@@ -138,7 +171,13 @@ export default function HangingLamp() {
                 <stop offset="100%" stopColor="#000000" stopOpacity="0" />
               </linearGradient>
 
-              <filter id="beam-soft-edge" x="-30%" y="-10%" width="160%" height="130%">
+              <filter
+                id="beam-soft-edge"
+                x="-30%"
+                y="-10%"
+                width="160%"
+                height="130%"
+              >
                 <feGaussianBlur stdDeviation="16" />
               </filter>
 
