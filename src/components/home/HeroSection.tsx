@@ -23,11 +23,10 @@ export default function HeroSection() {
           <span className="block">Elegance,</span>
           <span className="block text-[#aaa59f]">Redefined.</span>
         </h1>
-        <p className="my-5 max-w-[290px] text-[15px] leading-[1.4] text-[#c1bdb7] min-[640px]:my-[22px_17px] min-[640px]:max-w-[190px] min-[640px]:text-[13px] min-[1101px]:text-[15px]">
+        <p className="my-5 max-w-[290px] text-[15px] leading-[1.5] text-[#c1bdb7] min-[640px]:my-[22px_20px] min-[640px]:max-w-[230px] min-[640px]:text-[14px] min-[1101px]:max-w-[260px] min-[1101px]:text-[16px]">
           Discover handcrafted luxury watches that blend tradition with innovation.
         </p>
         <CTAButton
-          className="min-h-[38px] gap-2 px-4 text-[11px] min-[640px]:min-h-[30px] min-[640px]:px-5"
           href="#timepieces"
         >
           Buy now

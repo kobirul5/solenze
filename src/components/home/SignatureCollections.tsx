@@ -6,14 +6,14 @@ const shell = "mx-auto w-[calc(100%-2.5rem)] max-w-[1440px] min-[761px]:w-[calc(
 export default function SignatureCollections() {
   return (
     <section className={`${shell} py-[44px_56px] min-[521px]:py-[64px_84px]`} id="collections" aria-labelledby="collections-title">
-      <div className="mb-7 grid grid-cols-1 gap-3 min-[521px]:mb-10 min-[521px]:grid-cols-3 min-[521px]:items-start min-[521px]:gap-3 min-[761px]:mb-11 min-[761px]:gap-4">
+      <div className="mb-7 grid grid-cols-1 gap-3 min-[521px]:mb-10 min-[521px]:grid-cols-3 min-[521px]:items-start min-[521px]:gap-3 min-[761px]:mb-12 min-[761px]:gap-4">
         <h2
-          className="m-0 font-[family-name:var(--font-cormorant)] [font-variant:small-caps] text-[34px] font-normal leading-[0.95] tracking-[0.01em] text-[#f5f1eb] min-[521px]:col-span-2 min-[521px]:text-[38px] min-[761px]:text-[44px] min-[1101px]:text-[48px]"
+          className="m-0 font-[family-name:var(--font-cormorant)] [font-variant:small-caps] text-[36px] font-normal leading-[0.94] tracking-[0.01em] text-[#f5f1eb] min-[521px]:col-span-2 min-[521px]:text-[44px] min-[761px]:text-[52px] min-[1101px]:text-[60px]"
           id="collections-title"
         >
           Our Signature<br />Collections
         </h2>
-        <p className="m-0 max-w-[260px] text-xs leading-[1.6] text-[#cbc6bf] min-[521px]:col-start-3 min-[521px]:pt-1 min-[761px]:text-[13px]">
+        <p className="m-0 max-w-[300px] text-sm leading-[1.6] text-[#cbc6bf] min-[521px]:col-start-3 min-[521px]:pt-1.5 min-[761px]:text-[15px]">
           Timeless craftsmanship, designed for every style.
         </p>
       </div>

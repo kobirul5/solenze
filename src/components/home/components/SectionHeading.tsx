@@ -7,11 +7,11 @@ interface SectionHeadingProps {
 
 export default function SectionHeading({ id, title, description, action }: SectionHeadingProps) {
   return (
-    <div className="mb-6 flex flex-col gap-3 min-[521px]:flex-row min-[521px]:items-start min-[521px]:justify-between min-[521px]:gap-8 min-[521px]:mb-[38px]">
-      <h2 className="m-0 font-[family-name:var(--font-cormorant)] text-[30px] font-normal leading-[0.98] min-[521px]:text-[33px] min-[761px]:text-[39px]" id={id}>{title}</h2>
+    <div className="mb-7 flex flex-col gap-4 min-[521px]:mb-10 min-[521px]:flex-row min-[521px]:items-start min-[521px]:justify-between min-[521px]:gap-8 min-[761px]:mb-12">
+      <h2 className="m-0 font-[family-name:var(--font-cormorant)] [font-variant:small-caps] text-[36px] font-normal leading-[0.94] tracking-[0.01em] min-[521px]:text-[44px] min-[761px]:text-[52px] min-[1101px]:text-[60px]" id={id}>{title}</h2>
       {(description || action) && (
-        <div className="grid justify-items-start gap-2 min-[521px]:gap-3">
-          {description && <p className="m-0 max-w-[280px] text-[11px] leading-[1.6] text-[#cbc6bf] min-[521px]:max-w-[220px] min-[521px]:text-[11px] min-[761px]:max-w-[310px] min-[761px]:text-xs">{description}</p>}
+        <div className="grid justify-items-start gap-3 min-[521px]:gap-4">
+          {description && <p className="m-0 max-w-[320px] text-sm leading-[1.6] text-[#cbc6bf] min-[521px]:max-w-[280px] min-[761px]:max-w-[360px] min-[761px]:text-[15px]">{description}</p>}
           {action}
         </div>
       )}

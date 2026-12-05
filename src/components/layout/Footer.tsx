@@ -22,13 +22,13 @@ export default function Footer() {
           </div>
         </div>
         {columns.map((column) => <div key={column.title}>
-          <h3 className="mb-[18px] mt-[5px] text-xs font-medium text-[#f4f0e9]">{column.title}</h3>
+          <h3 className="mb-[18px] mt-[5px] text-sm font-medium text-[#f4f0e9]">{column.title}</h3>
           <ul className="m-0 grid list-none gap-3 p-0">
-            {column.links.map((link) => <li key={link.label}><Link className="text-[10px] text-[#aaa59f] transition-colors hover:text-[#f5f1eb]" href={link.href}>{link.label}</Link></li>)}
+            {column.links.map((link) => <li key={link.label}><Link className="text-xs text-[#aaa59f] transition-colors hover:text-[#f5f1eb] min-[761px]:text-[13px]" href={link.href}>{link.label}</Link></li>)}
           </ul>
         </div>)}
       </div>
-      <div className={`${shell} relative z-[1] flex flex-col gap-2.5 border-t border-white/10 pt-[17px] text-[10px] text-[#aaa59f] min-[521px]:flex-row min-[521px]:justify-between min-[521px]:gap-5`}>
+      <div className={`${shell} relative z-[1] flex flex-col gap-2.5 border-t border-white/10 pt-[17px] text-xs text-[#aaa59f] min-[521px]:flex-row min-[521px]:justify-between min-[521px]:gap-5`}>
         <span>© 2026 Solenzé. All rights reserved.</span>
         <Link className="transition-colors hover:text-[#f5f1eb]" href="mailto:hello@solenze.example">Contact atelier</Link>
       </div>

@@ -20,7 +20,7 @@ export default function Navbar() {
       <div className={`${shell} grid h-full grid-cols-[1fr_auto] items-center min-[761px]:grid-cols-3`}>
         <Link className={wordmark} href="/" aria-label="Solenzé home">SOLENZÉ</Link>
         <nav className="hidden items-center justify-center gap-[26px] min-[1101px]:gap-[42px] min-[761px]:flex" aria-label="Main navigation">
-          {navigation.map((item, index) => <Link className={`text-[10px] tracking-[0.08em] text-[#b5b1ac] transition-colors duration-200 hover:text-[#f5f1eb] ${index === 0 ? "text-[#f5f1eb]" : ""}`} key={item.label} href={item.href}>{item.label}</Link>)}
+          {navigation.map((item, index) => <Link className={`text-xs tracking-[0.08em] text-[#b5b1ac] transition-colors duration-200 hover:text-[#f5f1eb] min-[1101px]:text-[13px] ${index === 0 ? "text-[#f5f1eb]" : ""}`} key={item.label} href={item.href}>{item.label}</Link>)}
         </nav>
         <div className="flex items-center justify-end gap-1.5 min-[761px]:gap-[18px]">
           <button className={iconButton} type="button" aria-label={searchOpen ? "Close product search" : "Search timepieces"} aria-expanded={searchOpen} onClick={() => { setMenuOpen(false); setSearchOpen((open) => !open); }}>
@@ -39,7 +39,7 @@ export default function Navbar() {
         </ul>
       </div>}
       {menuOpen && <nav className="absolute inset-x-0 top-full grid gap-0 border-b border-[#f5f1eb]/[0.16] bg-[#000000] px-5 pb-3.5 pt-1.5 min-[761px]:hidden" aria-label="Mobile navigation">
-        {navigation.map((item) => <Link className="border-b border-white/[0.07] py-3.5 text-[10px] tracking-[0.08em] text-[#b5b1ac] hover:text-[#f5f1eb]" key={item.label} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</Link>)}
+        {navigation.map((item) => <Link className="border-b border-white/[0.07] py-3.5 text-xs tracking-[0.08em] text-[#b5b1ac] hover:text-[#f5f1eb]" key={item.label} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</Link>)}
       </nav>}
     </header>
   );

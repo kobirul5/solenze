@@ -23,27 +23,27 @@ export default function CraftsmanshipSection() {
       <div className="flex flex-col justify-between gap-8">
         <div>
           <h2
-            className="mb-4 mt-0 font-[family-name:var(--font-cormorant)] [font-variant:small-caps] text-[32px] font-normal leading-[0.95] tracking-[0.01em] text-[#f5f1eb] min-[521px]:text-[36px] min-[761px]:mb-5 min-[761px]:text-[44px] min-[1101px]:text-[48px]"
+            className="mb-4 mt-0 font-[family-name:var(--font-cormorant)] [font-variant:small-caps] text-[36px] font-normal leading-[0.94] tracking-[0.01em] text-[#f5f1eb] min-[521px]:text-[44px] min-[761px]:mb-5 min-[761px]:text-[52px] min-[1101px]:text-[60px]"
             id="craftsmanship-title"
           >
             Craftsmanship<br />Beyond Time
           </h2>
-          <p className="m-0 max-w-[390px] text-xs leading-[1.65] text-[#c3beb7] min-[761px]:text-[13px]">
+          <p className="m-0 max-w-[440px] text-sm leading-[1.65] text-[#c3beb7] min-[761px]:text-[15px] min-[1101px]:text-base">
             Every timepiece is meticulously designed with Swiss precision and modern artistry. Our watches are more than accessories—they are legacies.
           </p>
         </div>
 
         <div className="flex flex-col gap-5 min-[761px]:flex-row min-[761px]:items-end min-[761px]:justify-between min-[761px]:gap-6">
-          <div className="group relative aspect-[5/4] w-full max-w-[260px] overflow-hidden bg-[#161514] min-[521px]:max-w-[240px] min-[1101px]:max-w-[270px]">
+          <div className="group relative aspect-[5/4] w-full max-w-[270px] overflow-hidden bg-[#161514] min-[521px]:max-w-[250px] min-[1101px]:max-w-[280px]">
             <Image
               className="object-cover object-[center_48%] transition-transform duration-700 group-hover:scale-[1.045]"
               src="/watches/detail-watch.jpg"
               alt="Three polished mechanical watches with detailed dials"
               fill
-              sizes="(max-width: 520px) 75vw, 270px"
+              sizes="(max-width: 520px) 75vw, 280px"
             />
           </div>
-          <CTAButton className="shrink-0 min-[761px]:px-6" href="/coming-soon">Learn more</CTAButton>
+          <CTAButton className="shrink-0" href="/coming-soon">Learn more</CTAButton>
         </div>
       </div>
     </section>

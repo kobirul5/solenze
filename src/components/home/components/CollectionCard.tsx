@@ -30,13 +30,13 @@ export default function CollectionCard({ collection, index }: CollectionCardProp
         sizes="(max-width: 520px) 46vw, 33vw"
       />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 top-[45%] bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
-      <span className="absolute inset-x-2.5 bottom-2.5 z-[1] flex items-center justify-between gap-2 text-[11px] font-normal tracking-[0.01em] text-[#f5f1eb] min-[521px]:inset-x-3.5 min-[521px]:bottom-3 min-[761px]:inset-x-5 min-[761px]:bottom-4 min-[761px]:text-sm">
+      <span className="absolute inset-x-3 bottom-3 z-[1] flex items-center justify-between gap-2 text-xs font-normal tracking-[0.01em] text-[#f5f1eb] min-[521px]:inset-x-4 min-[521px]:bottom-3.5 min-[521px]:text-sm min-[761px]:inset-x-5 min-[761px]:bottom-4 min-[761px]:text-base">
         <span>{collection.name}</span>
         <span
-          className="grid h-7 w-9 shrink-0 place-items-center border border-white/20 bg-[#141210]/85 text-[#f5f1eb] transition-all duration-200 group-hover:translate-x-0.5 group-hover:border-[#b59a68] group-hover:bg-[#b59a68] group-hover:text-[#100e0b] min-[761px]:h-[34px] min-[761px]:w-[52px]"
+          className="grid h-8 w-10 shrink-0 place-items-center border border-white/20 bg-[#141210]/85 text-[#f5f1eb] transition-all duration-200 group-hover:translate-x-0.5 group-hover:border-[#b59a68] group-hover:bg-[#b59a68] group-hover:text-[#100e0b] min-[761px]:h-10 min-[761px]:w-[58px]"
           aria-hidden="true"
         >
-          <ArrowRight size={16} strokeWidth={1.4} />
+          <ArrowRight size={18} strokeWidth={1.4} />
         </span>
       </span>
     </Link>
