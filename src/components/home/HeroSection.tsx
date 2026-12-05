@@ -11,27 +11,27 @@ const serif = "font-[family-name:var(--font-cormorant)] font-normal";
 export default function HeroSection() {
   return (
     <section
-      className={`${shell} grid grid-cols-1 items-center gap-8 py-10 min-[640px]:min-h-[600px] min-[640px]:grid-cols-[minmax(0,0.95fr)_minmax(0,1.2fr)_minmax(0,0.65fr)] min-[640px]:gap-5 min-[640px]:py-8 min-[1101px]:min-h-[740px] min-[1101px]:gap-7`}
+      className={`${shell} grid grid-cols-1 items-center gap-8 py-10 min-[640px]:min-h-150 min-[640px]:grid-cols-[minmax(0,0.95fr)_minmax(0,1.2fr)_minmax(0,0.65fr)] min-[640px]:gap-5 min-[640px]:py-8 min-[1101px]:min-h-[740px] min-[1101px]:gap-7`}
       id="home"
       aria-labelledby="hero-title"
     >
       <div className="z-[2] min-[640px]:py-9">
         <h1
-          className={`${serif} [font-variant:small-caps] text-[56px] leading-[0.9] tracking-[-0.025em] min-[640px]:text-[52px] min-[1101px]:text-[80px]`}
+          className={`${serif} [font-variant:small-caps] text-[56px] leading-[0.9] tracking-tight min-[640px]:text-[52px] min-[1101px]:text-[80px]`}
           id="hero-title"
         >
           <span className="block">Timeless</span>
           <span className="block">Elegance,</span>
           <span className="block text-[#aaa59f]">Redefined.</span>
         </h1>
-        <p className="my-5 max-w-[380px] text-[24px] leading-[1.4] text-[#c1bdb7] min-[640px]:my-[22px_20px] min-[640px]:max-w-[340px] min-[1101px]:max-w-[400px]">
+        <p className="my-5 max-w-95 text-[24px] leading-[1.4] text-[#c1bdb7] min-[640px]:my-[22px_20px] min-[640px]:max-w-85 min-[1101px]:max-w-[400px]">
           Discover handcrafted luxury watches that blend tradition with
           innovation.
         </p>
         <CTAButton href="#timepieces">Buy now</CTAButton>
       </div>
 
-      <div className="relative mx-auto h-[600px] w-full max-w-[480px] overflow-hidden min-[640px]:h-[580px] min-[640px]:max-w-none min-[1101px]:h-[700px]">
+      <div className="relative mx-auto h-150 w-full max-w-120 overflow-hidden min-[640px]:h-145 min-[640px]:max-w-none min-[1101px]:h-175">
         <Image
           className="object-contain object-center"
           src="/hero/watch.png"
