@@ -1,38 +1,95 @@
 import Link from "next/link";
-import { AtSign, Camera, Play } from "lucide-react";
 
 const columns = [
-  { title: "Shop", links: [{ label: "Classic Collection", href: "#collections" }, { label: "Modern Collection", href: "#collections" }, { label: "Limited Edition", href: "#collections" }, { label: "Women Collection", href: "#collections" }] },
-  { title: "Company", links: [{ label: "Our story", href: "#story" }, { label: "Craftsmanship", href: "#craftsmanship" }, { label: "Careers", href: "/coming-soon" }, { label: "Press & media", href: "/coming-soon" }] },
-  { title: "Legal", links: [{ label: "Privacy policy", href: "/coming-soon" }, { label: "Terms & conditions", href: "/coming-soon" }, { label: "Cookie policy", href: "/coming-soon" }] },
+  {
+    title: "Shop",
+    links: [
+      { label: "Classic Collection", href: "#collections" },
+      { label: "Modern Collection", href: "#collections" },
+      { label: "Limited Edition", href: "#collections" },
+      { label: "Women Collection", href: "#collections" },
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      { label: "Our Story", href: "#story" },
+      { label: "Craftsmanship", href: "#craftsmanship" },
+      { label: "Careers", href: "/coming-soon" },
+      { label: "Press & Media", href: "/coming-soon" },
+    ],
+  },
+  {
+    title: "Legal",
+    links: [
+      { label: "Privacy Policy", href: "/coming-soon" },
+      { label: "Terms & Conditions", href: "/coming-soon" },
+      { label: "Cookie Policy", href: "/coming-soon" },
+    ],
+  },
 ];
+
 const shell = "mx-auto w-[calc(100%-2.5rem)] max-w-[1440px] min-[761px]:w-[calc(100%-5rem)] min-[1101px]:w-[calc(100%-8rem)]";
-const wordmark = "w-fit font-[family-name:var(--font-cormorant)] text-[22px] font-semibold leading-none tracking-[0.015em] min-[761px]:text-2xl";
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t border-white/[0.09] py-10 min-[761px]:py-[52px_84px]" id="contact">
-      <div className={`${shell} relative z-[1] grid grid-cols-2 gap-x-5 gap-y-[30px] pb-9 min-[521px]:grid-cols-3 min-[761px]:grid-cols-[1.4fr_repeat(3,0.55fr)] min-[761px]:gap-[42px] min-[761px]:pb-[52px]`}>
+    <footer className="relative overflow-hidden bg-[#000000] pt-14 min-[761px]:pt-20" id="contact">
+      <div className={`${shell} relative z-[1] grid grid-cols-2 gap-x-6 gap-y-10 min-[521px]:grid-cols-3 min-[761px]:grid-cols-[1.5fr_repeat(3,minmax(0,0.65fr))] min-[761px]:gap-10`}>
         <div className="col-span-2 min-[521px]:col-span-full min-[761px]:col-span-1">
-          <Link className={`${wordmark} inline-block text-[42px]`} href="/">SOLENZÉ</Link>
-          <div className="mt-[22px] flex gap-[17px]" aria-label="Social media">
-            <Link className="grid h-[25px] w-[25px] place-items-center text-[#e4dfd7] transition-colors hover:text-[#b59a68]" href="mailto:hello@solenze.example" aria-label="Email Solenzé"><AtSign size={16} /></Link>
-            <Link className="grid h-[25px] w-[25px] place-items-center text-[#e4dfd7] transition-colors hover:text-[#b59a68]" href="/coming-soon" aria-label="Instagram"><Camera size={16} /></Link>
-            <Link className="grid h-[25px] w-[25px] place-items-center text-[#e4dfd7] transition-colors hover:text-[#b59a68]" href="/coming-soon" aria-label="Video"><Play size={16} /></Link>
+          <Link
+            className="inline-block w-fit font-[family-name:var(--font-cormorant)] text-[38px] font-semibold leading-none tracking-[0.02em] text-[#f5f1eb] min-[761px]:text-[44px]"
+            href="/"
+          >
+            SOLENZÉ
+          </Link>
+          <div className="mt-8 flex items-center gap-6 text-[#f5f1eb]" aria-label="Social media">
+            <Link className="grid h-7 w-7 place-items-center transition-colors hover:text-[#b59a68]" href="/coming-soon" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+              </svg>
+            </Link>
+            <Link className="grid h-7 w-7 place-items-center transition-colors hover:text-[#b59a68]" href="/coming-soon" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </Link>
+            <Link className="grid h-7 w-7 place-items-center transition-colors hover:text-[#b59a68]" href="/coming-soon" aria-label="YouTube">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.19 28.6 28.6 0 0 0 2 12a28.6 28.6 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.6 28.6 0 0 0 22 12a28.6 28.6 0 0 0-.42-4.81zM10 15.25V8.75L15.65 12 10 15.25z" />
+              </svg>
+            </Link>
+            <Link className="grid h-7 w-7 place-items-center transition-colors hover:text-[#b59a68]" href="/coming-soon" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 0 0 1.88-2.38 8.59 8.59 0 0 1-2.72 1.04 4.28 4.28 0 0 0-7.3 3.9A12.14 12.14 0 0 1 3.04 4.8a4.28 4.28 0 0 0 1.32 5.71 4.24 4.24 0 0 1-1.94-.54v.05a4.28 4.28 0 0 0 3.43 4.2 4.3 4.3 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97A8.59 8.59 0 0 1 2 19.07a12.12 12.12 0 0 0 6.56 1.92c7.88 0 12.19-6.53 12.19-12.19 0-.19 0-.37-.01-.56A8.7 8.7 0 0 0 22.46 6z" />
+              </svg>
+            </Link>
           </div>
         </div>
-        {columns.map((column) => <div key={column.title}>
-          <h3 className="mb-[18px] mt-[5px] text-sm font-medium text-[#f4f0e9]">{column.title}</h3>
-          <ul className="m-0 grid list-none gap-3 p-0">
-            {column.links.map((link) => <li key={link.label}><Link className="text-xs text-[#aaa59f] transition-colors hover:text-[#f5f1eb] min-[761px]:text-[13px]" href={link.href}>{link.label}</Link></li>)}
-          </ul>
-        </div>)}
+
+        {columns.map((column) => (
+          <div key={column.title}>
+            <h3 className="mb-5 mt-1 text-[15px] font-medium text-[#f4f0e9] min-[761px]:text-[17px]">{column.title}</h3>
+            <ul className="m-0 grid list-none gap-3.5 p-0">
+              {column.links.map((link) => (
+                <li key={link.label}>
+                  <Link className="text-[13px] text-[#b5b0a8] transition-colors hover:text-[#f5f1eb] min-[761px]:text-[14px]" href={link.href}>
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
-      <div className={`${shell} relative z-[1] flex flex-col gap-2.5 border-t border-white/10 pt-[17px] text-xs text-[#aaa59f] min-[521px]:flex-row min-[521px]:justify-between min-[521px]:gap-5`}>
-        <span>© 2026 Solenzé. All rights reserved.</span>
-        <Link className="transition-colors hover:text-[#f5f1eb]" href="mailto:hello@solenze.example">Contact atelier</Link>
+
+      <div
+        className="pointer-events-none mt-10 select-none text-center font-[family-name:var(--font-cormorant)] text-[22vw] font-semibold leading-[0.82] tracking-[0.02em] text-white/[0.08] min-[761px]:mt-14"
+        aria-hidden="true"
+      >
+        SOLENZÉ
       </div>
-      <div className="pointer-events-none absolute -bottom-[0.3em] -left-3 -right-5 whitespace-nowrap font-[family-name:var(--font-cormorant)] text-[26vw] leading-[0.8] text-white/[0.035]">SOLENZÉ</div>
     </footer>
   );
 }
