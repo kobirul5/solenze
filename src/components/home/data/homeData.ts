@@ -69,7 +69,7 @@ export const products: Product[] = [
     collection: "Modern Collection",
     price: "$600",
     image: "/watches/product-celeste.jpg",
-    alt: "Black chronograph watch on dark stone",
+    alt: "Gold automatic watch with a dark dial and polished bracelet",
   },
   {
     id: "regal",
@@ -77,7 +77,7 @@ export const products: Product[] = [
     collection: "Signature Series",
     price: "$550",
     image: "/watches/product-regal.jpg",
-    alt: "Minimal black-dial watch set against a sunset",
+    alt: "Rose-gold chronograph with a pale dial against teal fabric",
   },
 ];
 

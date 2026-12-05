@@ -214,13 +214,15 @@ body {
 .watch-hero__visual {
 	position: relative;
 	align-self: stretch;
+	overflow: hidden;
 	min-height: 555px;
 	animation: watch-rise 900ms 100ms both;
 }
 
 .watch-hero__image {
 	object-fit: cover;
-	object-position: center 54%;
+	object-position: center 58%;
+	transform: scale(1.22);
 }
 
 .watch-hero__visual::after {
