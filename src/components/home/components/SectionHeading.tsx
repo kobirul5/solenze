@@ -11,7 +11,7 @@ export default function SectionHeading({ id, title, description, action }: Secti
       <h2 className="m-0 font-[family-name:var(--font-cormorant)] [font-variant:small-caps] text-[36px] font-normal leading-[0.94] tracking-[0.01em] min-[521px]:text-[44px] min-[761px]:text-[52px] min-[1101px]:text-[60px]" id={id}>{title}</h2>
       {(description || action) && (
         <div className="grid justify-items-start gap-3 min-[521px]:gap-4">
-          {description && <p className="m-0 max-w-[320px] text-sm leading-[1.6] text-[#cbc6bf] min-[521px]:max-w-[280px] min-[761px]:max-w-[360px] min-[761px]:text-[15px]">{description}</p>}
+          {description && <p className="m-0 max-w-[520px] text-[24px] leading-[1.4] text-[#cbc6bf] min-[521px]:max-w-[440px] min-[761px]:max-w-[540px]">{description}</p>}
           {action}
         </div>
       )}

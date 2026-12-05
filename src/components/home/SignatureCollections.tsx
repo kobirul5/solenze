@@ -13,7 +13,7 @@ export default function SignatureCollections() {
         >
           Our Signature<br />Collections
         </h2>
-        <p className="m-0 max-w-[300px] text-sm leading-[1.6] text-[#cbc6bf] min-[521px]:col-start-3 min-[521px]:pt-1.5 min-[761px]:text-[15px]">
+        <p className="m-0 max-w-[420px] text-[24px] leading-[1.4] text-[#cbc6bf] min-[521px]:col-start-3 min-[521px]:pt-1.5">
           Timeless craftsmanship, designed for every style.
         </p>
       </div>

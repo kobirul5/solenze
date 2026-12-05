@@ -28,7 +28,7 @@ export default function CraftsmanshipSection() {
           >
             Craftsmanship<br />Beyond Time
           </h2>
-          <p className="m-0 max-w-[440px] text-sm leading-[1.65] text-[#c3beb7] min-[761px]:text-[15px] min-[1101px]:text-base">
+          <p className="m-0 max-w-[560px] text-[24px] leading-[1.45] text-[#c3beb7]">
             Every timepiece is meticulously designed with Swiss precision and modern artistry. Our watches are more than accessories—they are legacies.
           </p>
         </div>

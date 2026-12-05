@@ -10,7 +10,7 @@ const serif = "font-[family-name:var(--font-cormorant)] font-normal";
 export default function HeroSection() {
   return (
     <section
-      className={`${shell} grid grid-cols-1 items-center gap-8 py-10 min-[640px]:h-[600px] min-[640px]:grid-cols-[minmax(0,0.82fr)_minmax(0,1.3fr)_minmax(0,0.65fr)] min-[640px]:gap-5 min-[640px]:py-0 min-[1101px]:h-[740px] min-[1101px]:gap-7`}
+      className={`${shell} grid grid-cols-1 items-center gap-8 py-10 min-[640px]:min-h-[600px] min-[640px]:grid-cols-[minmax(0,0.95fr)_minmax(0,1.2fr)_minmax(0,0.65fr)] min-[640px]:gap-5 min-[640px]:py-8 min-[1101px]:min-h-[740px] min-[1101px]:gap-7`}
       id="home"
       aria-labelledby="hero-title"
     >
@@ -23,7 +23,7 @@ export default function HeroSection() {
           <span className="block">Elegance,</span>
           <span className="block text-[#aaa59f]">Redefined.</span>
         </h1>
-        <p className="my-5 max-w-[290px] text-[15px] leading-[1.5] text-[#c1bdb7] min-[640px]:my-[22px_20px] min-[640px]:max-w-[230px] min-[640px]:text-[14px] min-[1101px]:max-w-[260px] min-[1101px]:text-[16px]">
+        <p className="my-5 max-w-[380px] text-[24px] leading-[1.4] text-[#c1bdb7] min-[640px]:my-[22px_20px] min-[640px]:max-w-[340px] min-[1101px]:max-w-[400px]">
           Discover handcrafted luxury watches that blend tradition with innovation.
         </p>
         <CTAButton
