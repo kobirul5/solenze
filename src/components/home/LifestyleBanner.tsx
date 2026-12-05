@@ -5,20 +5,18 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   motion,
+  useInView,
   useReducedMotion,
   useScroll,
   useTransform,
 } from "motion/react";
-import {
-  CINEMATIC_EASE,
-  DEFAULT_VIEWPORT,
-  LUXURY_EASE,
-} from "./motion/variants";
+import { CINEMATIC_EASE, LUXURY_EASE } from "./motion/variants";
 
 const serif = "font-[family-name:var(--font-cormorant)] font-normal";
 
 export default function LifestyleBanner() {
   const sectionRef = useRef<HTMLElement>(null);
+  const isInView = useInView(sectionRef, { once: true, amount: 0.12 });
   const shouldReduceMotion = useReducedMotion();
   const [isDesktop, setIsDesktop] = useState(false);
 
@@ -50,18 +48,11 @@ export default function LifestyleBanner() {
     >
       <motion.div
         className="absolute inset-0 -z-20"
-        initial={
-          shouldReduceMotion
-            ? { opacity: 0 }
-            : { clipPath: "inset(8% 0% 8% 0%)", opacity: 0.7 }
+        initial={{ opacity: 0, scale: 1.05 }}
+        animate={
+          isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 1.05 }
         }
-        whileInView={
-          shouldReduceMotion
-            ? { opacity: 1 }
-            : { clipPath: "inset(0% 0% 0% 0%)", opacity: 1 }
-        }
-        viewport={DEFAULT_VIEWPORT}
-        transition={{ duration: 1.1, ease: CINEMATIC_EASE }}
+        transition={{ duration: 1.05, ease: CINEMATIC_EASE }}
       >
         <motion.div
           className="absolute inset-0 will-change-transform"
@@ -84,9 +75,8 @@ export default function LifestyleBanner() {
         <motion.h2
           className={`${serif} [font-variant:small-caps] m-0 max-w-[460px] text-[36px] leading-[0.94] tracking-[0.01em] min-[521px]:text-[44px] min-[761px]:text-[52px] min-[1101px]:text-[58px]`}
           id="story-title"
-          initial={{ opacity: 0, x: shouldReduceMotion ? 0 : -28 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={DEFAULT_VIEWPORT}
+          initial={{ opacity: 0, x: -28 }}
+          animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -28 }}
           transition={{ duration: 0.85, delay: 0.16, ease: LUXURY_EASE }}
         >
           Where Time
@@ -95,9 +85,8 @@ export default function LifestyleBanner() {
         </motion.h2>
         <motion.p
           className="m-0 max-w-[600px] text-[24px] leading-[1.45] text-[#e0dcd6] min-[761px]:max-w-[640px]"
-          initial={{ opacity: 0, x: shouldReduceMotion ? 0 : 28 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={DEFAULT_VIEWPORT}
+          initial={{ opacity: 0, x: 28 }}
+          animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 28 }}
           transition={{ duration: 0.85, delay: 0.26, ease: LUXURY_EASE }}
         >
           From power meetings to midnight soirées, discover pieces crafted to
