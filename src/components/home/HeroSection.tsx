@@ -10,20 +10,20 @@ const serif = "font-[family-name:var(--font-cormorant)] font-normal";
 export default function HeroSection() {
   return (
     <section
-      className={`${shell} grid grid-cols-1 items-center gap-8 py-10 min-[640px]:h-[360px] min-[640px]:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)_minmax(0,0.76fr)] min-[640px]:gap-5 min-[640px]:py-0 min-[1101px]:gap-7`}
+      className={`${shell} grid grid-cols-1 items-center gap-8 py-10 min-[640px]:h-[600px] min-[640px]:grid-cols-[minmax(0,0.82fr)_minmax(0,1.3fr)_minmax(0,0.65fr)] min-[640px]:gap-5 min-[640px]:py-0 min-[1101px]:h-[740px] min-[1101px]:gap-7`}
       id="home"
       aria-labelledby="hero-title"
     >
       <div className="z-[2] min-[640px]:py-9">
         <h1
-          className={`${serif} [font-variant:small-caps] text-[36px] leading-[0.9] tracking-[-0.025em] min-[640px]:text-[32px] min-[1101px]:text-[52px]`}
+          className={`${serif} [font-variant:small-caps] text-[56px] leading-[0.9] tracking-[-0.025em] min-[640px]:text-[52px] min-[1101px]:text-[80px]`}
           id="hero-title"
         >
           <span className="block">Timeless</span>
           <span className="block">Elegance,</span>
           <span className="block text-[#aaa59f]">Redefined.</span>
         </h1>
-        <p className="my-5 max-w-[290px] text-[13px] leading-[1.4] text-[#c1bdb7] min-[640px]:my-[22px_17px] min-[640px]:max-w-[175px] min-[640px]:text-[11px] min-[1101px]:text-[13px]">
+        <p className="my-5 max-w-[290px] text-[15px] leading-[1.4] text-[#c1bdb7] min-[640px]:my-[22px_17px] min-[640px]:max-w-[190px] min-[640px]:text-[13px] min-[1101px]:text-[15px]">
           Discover handcrafted luxury watches that blend tradition with innovation.
         </p>
         <CTAButton
@@ -34,11 +34,11 @@ export default function HeroSection() {
         </CTAButton>
       </div>
 
-      <div className="relative mx-auto h-[390px] w-full max-w-[360px] overflow-hidden min-[640px]:h-[340px] min-[640px]:max-w-none">
+      <div className="relative mx-auto h-[600px] w-full max-w-[480px] overflow-hidden min-[640px]:h-[580px] min-[640px]:max-w-none min-[1101px]:h-[700px]">
         <Image
-          className="scale-[1.6] object-cover object-[center_62%] min-[640px]:-translate-y-[119px] min-[640px]:scale-[1.55]"
-          src="/watches/hero-watch.jpg"
-          alt="Cream-dial mechanical watch with a hand-stitched leather strap"
+          className="object-contain object-center"
+          src="/hero/watch.png"
+          alt="Gold-dial mechanical watch with a brown leather strap"
           fill
           priority
           sizes="(max-width: 639px) 90vw, 36vw"
