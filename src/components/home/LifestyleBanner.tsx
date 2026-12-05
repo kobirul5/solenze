@@ -4,7 +4,7 @@ import Link from "next/link";
 const serif = "font-[family-name:var(--font-cormorant)] font-normal";
 export default function LifestyleBanner() {
   return (
-    <section className="isolate flex min-h-[390px] items-end bg-[#111] py-[34px] min-[521px]:min-h-[520px] min-[521px]:py-[58px]" id="story" aria-labelledby="story-title">
+    <section className="relative isolate flex min-h-[390px] items-end bg-[#111] py-[34px] min-[521px]:min-h-[520px] min-[521px]:py-[58px]" id="story" aria-labelledby="story-title">
       <Image className="-z-20 object-cover object-[center_44%]" src="/watches/lifestyle.jpg" alt="A gentleman in a tailored suit wearing a classic wristwatch" fill sizes="100vw" />
       <div className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,rgba(0,0,0,0.78),rgba(0,0,0,0.12)_65%),linear-gradient(90deg,rgba(0,0,0,0.2),transparent_70%)]" />
       <div className="mx-auto flex w-[calc(100%-2.5rem)] flex-col items-start justify-between gap-[18px] min-[761px]:w-[calc(100%-5rem)] min-[1101px]:w-[calc(100%-8rem)] min-[1440px]:max-w-[1440px] min-[761px]:flex-row min-[761px]:items-end min-[761px]:gap-9">
