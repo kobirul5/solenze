@@ -123,7 +123,7 @@ src/
 | --- | --- | --- | --- |
 | `/` | `HomePage` | Static | Main Solenzé watch storefront |
 | `/coming-soon` | `NotFoundPage` | Static | Placeholder destination for `?collection=` and `?piece=` links |
-| `*` | Default Next.js 404 | Dynamic/Fallback | No custom root `not-found.tsx` defined |
+| `*` | `NotFound` (`src/app/not-found.tsx`) | Static | Unmatched URLs render the Coming Soon page (`NotFoundPage`) |
 
 ---
 
