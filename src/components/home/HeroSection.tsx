@@ -9,7 +9,7 @@ const serif = "font-[family-name:var(--font-cormorant)] font-normal";
 
 export default function HeroSection() {
   return (
-    <section className={`${shell} grid items-center gap-x-[18px] gap-y-0 py-[28px] min-[521px]:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] min-[761px]:grid-cols-[minmax(175px,0.8fr)_minmax(275px,1.2fr)_minmax(150px,0.7fr)] min-[761px]:gap-[18px] min-[761px]:py-[34px_46px] min-[1101px]:grid-cols-[minmax(210px,0.82fr)_minmax(330px,1.35fr)_minmax(190px,0.78fr)] min-[1101px]:gap-7 min-[1101px]:py-[34px_46px]`} id="home" aria-labelledby="hero-title">
+    <section className={`${shell} grid grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] items-center gap-x-[9px] gap-y-0 py-[28px_42px] min-[521px]:gap-x-[18px] min-[761px]:grid-cols-[minmax(175px,0.8fr)_minmax(275px,1.2fr)_minmax(150px,0.7fr)] min-[761px]:gap-[18px] min-[761px]:py-[34px_46px] min-[1101px]:grid-cols-[minmax(210px,0.82fr)_minmax(330px,1.35fr)_minmax(190px,0.78fr)] min-[1101px]:gap-7 min-[1101px]:py-[34px_46px]`} id="home" aria-labelledby="hero-title">
       <div className="z-[2] row-start-1 min-[761px]:py-9">
         <h1 className={`${serif} text-[31px] leading-[0.98] min-[521px]:text-[39px] min-[761px]:text-[45px] min-[1101px]:text-[52px] min-[1101px]:leading-[0.92]`} id="hero-title">
           <span className="block">Timeless</span><span className="block">Elegance,</span><span className="block text-[#aaa59f]">Redefined.</span>

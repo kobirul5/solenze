@@ -23,7 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${plusJakartaSans.className} ${cormorantGaramond.variable}`}>
+    <html lang="en" className={`${plusJakartaSans.className} ${cormorantGaramond.variable} scroll-smooth scroll-pt-20 scheme-dark max-[760px]:scroll-pt-16`}>
       <body className="min-h-screen antialiased">{children}</body>
     </html>
   );
