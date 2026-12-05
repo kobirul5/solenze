@@ -32,3 +32,4 @@ bun-debug.log*
 # Local OS files
 .DS_Store
 *.pem
+.vscode
