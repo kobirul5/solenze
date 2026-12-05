@@ -1,5 +1,5 @@
-import NotFoundPage from "@/components/not-found/NotFoundPage";
+import HomePage from "@/components/home/HomePage";
 
 export default function Page() {
-  return <NotFoundPage />;
+  return <HomePage />;
 }
