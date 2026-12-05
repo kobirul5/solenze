@@ -26,7 +26,10 @@ export default function Navbar() {
             type="button"
             aria-label={searchOpen ? "Close product search" : "Search timepieces"}
             aria-expanded={searchOpen}
-            onClick={() => setSearchOpen((open) => !open)}
+            onClick={() => {
+              setMenuOpen(false);
+              setSearchOpen((open) => !open);
+            }}
           >
             {searchOpen ? <X size={16} strokeWidth={1.4} /> : <Search size={16} strokeWidth={1.4} />}
           </button>
@@ -38,7 +41,10 @@ export default function Navbar() {
             type="button"
             aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={menuOpen}
-            onClick={() => setMenuOpen((open) => !open)}
+            onClick={() => {
+              setSearchOpen(false);
+              setMenuOpen((open) => !open);
+            }}
           >
             {menuOpen ? <X size={18} strokeWidth={1.4} /> : <Menu size={18} strokeWidth={1.4} />}
           </button>

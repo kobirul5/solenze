@@ -8,7 +8,7 @@ export default function CraftsmanshipSection() {
       <div className="craftsmanship__image">
         <Image
           src="/watches/craftsmanship.jpg"
-          alt="A watchmaker's hands assembling a mechanical timepiece"
+          alt="Close-up of a gold mechanical watch with an intricate dial"
           fill
           sizes="(max-width: 520px) 100vw, 54vw"
         />
@@ -19,7 +19,7 @@ export default function CraftsmanshipSection() {
         <div className="craftsmanship__detail">
           <Image
             src="/watches/detail-watch.jpg"
-            alt="Close detail of a blue watch dial and polished case"
+            alt="Three polished mechanical watches with detailed dials"
             fill
             sizes="(max-width: 520px) 75vw, 22vw"
           />
