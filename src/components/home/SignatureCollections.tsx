@@ -6,6 +6,7 @@ export default function SignatureCollections() {
   return (
     <section className="watch-shell watch-section" id="collections" aria-labelledby="collections-title">
       <SectionHeading
+        id="collections-title"
         title={<>Our Signature<br />Collections</>}
         description="Timeless craftsmanship, designed for every style."
       />

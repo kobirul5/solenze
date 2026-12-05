@@ -14,7 +14,7 @@ export default function CraftsmanshipSection() {
         />
       </div>
       <div className="watch-craftsmanship__copy">
-        <SectionHeading title={<>Craftsmanship<br />Beyond Time</>} />
+        <SectionHeading id="craftsmanship-title" title={<>Craftsmanship<br />Beyond Time</>} />
         <p>Every timepiece is meticulously designed with Swiss precision and modern artistry. Our watches are more than accessories — they are legacies, made to be passed on.</p>
         <div className="craftsmanship__detail">
           <Image

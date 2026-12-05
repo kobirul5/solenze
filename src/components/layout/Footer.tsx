@@ -37,7 +37,7 @@ export default function Footer() {
         <div className="watch-footer__brand">
           <Link className="watch-wordmark" href="/">SOLENZÉ</Link>
           <div className="watch-footer__socials" aria-label="Social media">
-            <Link href="/coming-soon" aria-label="Email"><AtSign size={16} /></Link>
+            <Link href="mailto:hello@solenze.example" aria-label="Email Solenzé"><AtSign size={16} /></Link>
             <Link href="/coming-soon" aria-label="Instagram"><Camera size={16} /></Link>
             <Link href="/coming-soon" aria-label="Video"><Play size={16} /></Link>
           </div>

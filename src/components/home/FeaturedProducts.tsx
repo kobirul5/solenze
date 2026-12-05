@@ -7,6 +7,7 @@ export default function FeaturedProducts() {
   return (
     <section className="watch-shell watch-section watch-featured" id="timepieces" aria-labelledby="timepieces-title">
       <SectionHeading
+        id="timepieces-title"
         title={<>Our Most Desired<br />Timepieces</>}
         description="Crafted with precision and admired worldwide, these signature pieces define timeless elegance."
         action={<CTAButton href="/coming-soon">Explore more</CTAButton>}
