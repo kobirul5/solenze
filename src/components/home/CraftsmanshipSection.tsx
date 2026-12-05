@@ -44,9 +44,9 @@ export default function CraftsmanshipSection() {
           transition={{ duration: 1.15, ease: CINEMATIC_EASE }}
         >
           <Image
-            className="object-cover object-[50%_42%] transition-transform duration-700 ease-out group-hover:scale-[1.045]"
-            src="/watches/craftsmanship.jpg"
-            alt="Close-up of a gold mechanical watch with an intricate dial"
+            className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.045]"
+            src="/craft/1.png"
+            alt="Skeleton-dial gold mechanical watch worn on a gentleman's wrist"
             fill
             sizes="(max-width: 520px) 100vw, 48vw"
           />
@@ -108,9 +108,9 @@ export default function CraftsmanshipSection() {
               }}
             >
               <Image
-                className="object-cover object-[center_48%] transition-transform duration-700 ease-out group-hover:scale-[1.045]"
-                src="/watches/detail-watch.jpg"
-                alt="Three polished mechanical watches with detailed dials"
+                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.045]"
+                src="/craft/2.png"
+                alt="Close-up of a blue Roman-numeral dial mechanical watch"
                 fill
                 sizes="(max-width: 520px) 75vw, 280px"
               />
