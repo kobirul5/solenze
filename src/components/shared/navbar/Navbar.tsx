@@ -29,7 +29,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
   const isDarkSurface = variant === "dark";
 
   const headerTone = isDarkSurface
-    ? "bg-[#111113]/90 border-b border-white/10 backdrop-blur-xl"
+    ? "bg-[#000000]/90 border-b border-white/10 backdrop-blur-xl"
       : isScrolled
         ? "bg-white/90 border-b border-[#087ef5]/10 backdrop-blur-xl shadow-[0_8px_30px_rgba(8,126,245,0.06)]"
       : "bg-transparent";
@@ -78,7 +78,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
             transition={{ duration: 0.22, ease: "easeOut" }}
             className={`absolute top-[68px] right-5 left-5 z-50 mx-0 mb-4 overflow-hidden rounded-2xl border p-4 shadow-xl backdrop-blur-xl md:hidden ${
               isDarkSurface
-                ? "border-white/15 bg-[#19191d]/95 text-[#fdf2ea]"
+                ? "border-white/15 bg-[#000000]/95 text-[#fdf2ea]"
                 : "border-[#087ef5]/15 bg-white/98 text-[#23364b]"
             }`}
           >

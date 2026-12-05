@@ -135,7 +135,7 @@ export default function HangingLamp() {
                 <stop offset="12%" stopColor="#fffaf0" stopOpacity="0.5" />
                 <stop offset="35%" stopColor="#f5f0e6" stopOpacity="0.25" />
                 <stop offset="65%" stopColor="#e8e2d5" stopOpacity="0.09" />
-                <stop offset="100%" stopColor="#111113" stopOpacity="0" />
+                <stop offset="100%" stopColor="#000000" stopOpacity="0" />
               </linearGradient>
 
               <filter id="beam-soft-edge" x="-30%" y="-10%" width="160%" height="130%">

@@ -32,13 +32,13 @@ export default function Navbar() {
           </button>
         </div>
       </div>
-      {searchOpen && <div className="absolute right-5 top-full z-30 w-[min(360px,calc(100vw-40px))] border border-[#f5f1eb]/[0.16] bg-[#10100f] p-[18px] shadow-[0_18px_48px_rgba(0,0,0,0.42)] min-[761px]:right-[max(64px,calc((100vw-1440px)/2))]" role="search">
+      {searchOpen && <div className="absolute right-5 top-full z-30 w-[min(360px,calc(100vw-40px))] border border-[#f5f1eb]/[0.16] bg-[#000000] p-[18px] shadow-[0_18px_48px_rgba(0,0,0,0.42)] min-[761px]:right-[max(64px,calc((100vw-1440px)/2))]" role="search">
         <input className="w-full border-0 border-b border-[#f5f1eb]/[0.16] bg-transparent px-0.5 py-3 text-[13px] text-[#f5f1eb] outline-none" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search timepieces" aria-label="Search timepieces" autoFocus />
         <ul className="mt-3 grid list-none gap-0.5 p-0">
           {searchResults.length ? searchResults.map((product) => <li key={product.id}><Link className="flex justify-between gap-5 px-0.5 py-2 text-xs text-[#a7a29c] hover:text-[#f5f1eb]" href={`/coming-soon?piece=${product.id}`} onClick={() => setSearchOpen(false)}><span>{product.name}</span><span>{product.price}</span></Link></li>) : <li><p className="m-0 px-0.5 py-2 text-xs text-[#a7a29c]">No timepieces found.</p></li>}
         </ul>
       </div>}
-      {menuOpen && <nav className="absolute inset-x-0 top-full grid gap-0 border-b border-[#f5f1eb]/[0.16] bg-[#090908] px-5 pb-3.5 pt-1.5 min-[761px]:hidden" aria-label="Mobile navigation">
+      {menuOpen && <nav className="absolute inset-x-0 top-full grid gap-0 border-b border-[#f5f1eb]/[0.16] bg-[#000000] px-5 pb-3.5 pt-1.5 min-[761px]:hidden" aria-label="Mobile navigation">
         {navigation.map((item) => <Link className="border-b border-white/[0.07] py-3.5 text-[10px] tracking-[0.08em] text-[#b5b1ac] hover:text-[#f5f1eb]" key={item.label} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</Link>)}
       </nav>}
     </header>

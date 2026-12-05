@@ -44,6 +44,10 @@ export default function HeroSection() {
           sizes="(max-width: 639px) 90vw, 36vw"
         />
         <div
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,#000000_0%,transparent_18%,transparent_82%,#000000_100%)]"
+          aria-hidden="true"
+        />
+        <div
           className="absolute inset-x-0 bottom-2 flex items-center justify-center gap-2"
           role="group"
           aria-label="Featured watch slides"
